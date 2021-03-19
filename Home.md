@@ -2,8 +2,6 @@ Welcome to the Signals wiki!
 
 Here are some notes on useful links, tools, etc.
 
-http://circuitcalculator.com/lcfilter.htm
-
 Nice LC filter calculator. Easier to use than your HP/Ti.
 
 http://circuitcalculator.com/lcfilter.htm
