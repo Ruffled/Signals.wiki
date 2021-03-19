@@ -16,6 +16,10 @@ http://www.kerrywong.com/2016/10/08/linear-mosfet-and-its-use-in-electronic-load
 
 https://www.baldengineer.com/pwm-3-pin-pc-fan-arduino.html
 
+A useful TI document on driving MOSFETS
+
+https://www.ti.com/lit/ml/slua618a/slua618a.pdf
+
 And a video of the breadboard.
 
 https://photos.app.goo.gl/SqipFY7FM5XzdMmT7
